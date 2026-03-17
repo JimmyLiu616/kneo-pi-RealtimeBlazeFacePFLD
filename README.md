@@ -103,8 +103,4 @@ Try auto probe first:
 
 Then pin to the discovered working modes.
 
-## GitHub Upload Notes
 
-- NEF files are usually large; prefer Git LFS for model binaries.
-- Keep script and model-id mapping documented together (this file).
-- Add a short demo screenshot/video for easier reproduction.
